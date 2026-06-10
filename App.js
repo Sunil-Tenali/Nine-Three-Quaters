@@ -64,10 +64,7 @@ const Graph = () => {
     currentGraph: null,
   });
 
-  useEffect(() => {
-    loadSavedProgress();
-    initializeGraph();
-  }, [loadSavedProgress, initializeGraph]);
+  
   useEffect(() => {
     if (assignedQuiz && !quizFinished) {
       setQuestionTimer(0);
@@ -140,6 +137,11 @@ const Graph = () => {
       console.log("Error loading progress:", error);
     }
   }, []);
+
+  useEffect(() => {
+    loadSavedProgress();
+    initializeGraph();
+  }, [loadSavedProgress, initializeGraph]);
 
   const saveProgress = async () => {
     try {

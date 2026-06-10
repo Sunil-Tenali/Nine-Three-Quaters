@@ -101,5 +101,5 @@ Permissions
 No license specified. If you intend open-source distribution, add a LICENSE file (e.g., MIT).
 
 ## Author
-- Jignesh Parmar (jigs1188)
-- Email: parmarjigs1188@gmail.com
+- Sunil Varma Tenali
+- Email: sunilvarma.tenali@gmail.com
