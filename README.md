@@ -1,4 +1,4 @@
-# newgame
+# Nine-Three-Quaters
 
 An Expo + React Native mobile app featuring quiz flows and QR code scanning. Built with React Navigation, Redux Toolkit, and Firebase.
 
